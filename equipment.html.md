@@ -1,0 +1,1 @@
+For soccer cleats I normally get them from Adidas. There are other sport shops you can go shop at also. There is not equipment needed for soccer, but depending on the sport you want to play, the requirements might include a lot. Make sure you prepare ahead of time and figure out what you want to play and the equipment you will need for that targeted sport. 
