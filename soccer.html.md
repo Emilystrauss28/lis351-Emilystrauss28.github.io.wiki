@@ -1,0 +1,1 @@
+Something a little about me is that I love the sport, soccer. I used to play when I was little and I went to college to play. I did transfer colleges very recently but now I am playing intramural soccer and I think it is a lot of fun!
