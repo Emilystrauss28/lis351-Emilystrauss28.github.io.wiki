@@ -1,1 +1,1 @@
-Hello! My name is Emily Strauss and this is my homepage. This will introduce me talking about sports as I am huge in sports especially soccer. 
+Hello! My name is Emily Strauss and this is my homepage. This will introduce me talking about sports as I am huge in sports especially soccer. I am currently a junior at UW-Madison studying agribusiness with a certificate in digital studies. 
