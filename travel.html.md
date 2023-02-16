@@ -1,0 +1,1 @@
+Some qualities to look for is the traveling.If you want to exceed in a sport, you will most likely need to do a lot of traveling which will add up in costs but it is a great idea.  
