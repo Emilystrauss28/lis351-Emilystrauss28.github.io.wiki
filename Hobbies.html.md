@@ -1,0 +1,1 @@
+As previously stated, I enjoy playing soccer, but I also enjoy watching football especially NFL and I also love going to the gym and getting active. 
